@@ -2,6 +2,8 @@
   <img src="./assets/profile-banner-aurora.svg" alt="Aditya Narayan Rai — Developer | Web Development | Game Development | Problem Solving" width="100%" />
 </div>
 
+<p align="center"><strong><a href="https://aditya-rai-portfolio.promisingcatkin9.chatgpt.site">Explore my interactive portfolio</a></strong> · Animated projects, skills and developer workflow</p>
+
 ## Featured project
 
 [![ITCS — Industrial logistics simulator, animated warehouse concept illustration](./assets/itcs-warehouse-live.svg)](https://github.com/AdityaRai-2007/ITCS)
