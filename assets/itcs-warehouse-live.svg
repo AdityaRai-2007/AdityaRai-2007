@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="335" viewBox="0 0 1200 335" role="img">
+<title>ITCS — Industrial logistics simulator</title><desc>Concept illustration, with two independently moving vehicles, alternating loading bays, and schematic amber and emerald warehouse routes.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1C1913"/><stop offset="1" stop-color="#112820"/></linearGradient><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#749B7D" stroke-opacity=".11" fill="none"/></pattern></defs>
+<style><![CDATA[
+.a{animation:a 14s linear infinite}.b{animation:b 18s linear infinite}.dock1{animation:dock 14s ease-in-out infinite}.dock2{animation:dock2 18s ease-in-out infinite}
+@keyframes a {0%,8%{transform:translate(727px,249px)}30%{transform:translate(727px,104px)}55%,62%{transform:translate(983px,104px)}85%{transform:translate(983px,249px)}100%{transform:translate(727px,249px)}}
+@keyframes b {0%,10%{transform:translate(1116px,260px)}32%{transform:translate(1116px,150px)}50%,58%{transform:translate(1035px,150px)}79%{transform:translate(1035px,260px)}100%{transform:translate(1116px,260px)}}
+@keyframes dock{0%,100%{opacity:.25}48%,68%{opacity:1}82%{opacity:.25}}
+@keyframes dock2{0%,100%{opacity:.25}45%,63%{opacity:1}80%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.a,.b,.dock1,.dock2{animation:none!important}.a{transform:translate(727px,249px)}.b{transform:translate(1116px,260px)}}
+]]></style>
+<rect x="1" y="1" width="1198" height="333" rx="20" fill="url(#bg)" stroke="#53654B" stroke-width="2"/>
+<path d="M34 36H34V299" stroke="#DAA75A" stroke-width="3"/>
+<text x="55" y="53" font-family="monospace" font-size="14" letter-spacing="2.5" fill="#FFC974">FEATURED BUILD / 01</text>
+<text x="53" y="132" font-family="Arial,sans-serif" font-size="69" font-weight="700" fill="#FDF3D5">ITCS</text>
+<text x="55" y="169" font-family="Arial,sans-serif" font-size="24" font-weight="600" fill="#E8ECDC">Industrial logistics simulator</text>
+<text x="55" y="205" font-family="Arial,sans-serif" font-size="18" fill="#B9CFB9">Warehouse mapping · AGV fleet operations</text>
+<text x="55" y="232" font-family="Arial,sans-serif" font-size="18" fill="#B9CFB9">Route planning · Interactive web simulation</text>
+<rect x="55" y="264" width="206" height="38" rx="7" fill="#E6B866"/><text x="71" y="288" font-family="monospace" font-weight="bold" font-size="15" fill="#1A271A">EXPLORE PROJECT →</text>
+<rect x="645" y="26" width="524" height="283" rx="13" fill="#0D1916" stroke="#456653"/>
+<rect x="661" y="63" width="492" height="222" rx="8" fill="url(#grid)" stroke="#354A3C"/><text x="667" y="49" font-family="monospace" font-size="12" fill="#AFC8A6">CONCEPT VIEW / WAREHOUSE ROUTING</text>
+<g fill="#253A2B" stroke="#547B50"><rect x="757" y="128" width="54" height="35" rx="4"/><path d="M765 139h38 M765 151h38" stroke="#75A46B" opacity=".6"/><rect x="829" y="128" width="54" height="35" rx="4"/><path d="M837 139h38 M837 151h38" stroke="#75A46B" opacity=".6"/><rect x="901" y="128" width="54" height="35" rx="4"/><path d="M909 139h38 M909 151h38" stroke="#75A46B" opacity=".6"/><rect x="757" y="184" width="54" height="35" rx="4"/><path d="M765 195h38 M765 207h38" stroke="#75A46B" opacity=".6"/><rect x="829" y="184" width="54" height="35" rx="4"/><path d="M837 195h38 M837 207h38" stroke="#75A46B" opacity=".6"/><rect x="901" y="184" width="54" height="35" rx="4"/><path d="M909 195h38 M909 207h38" stroke="#75A46B" opacity=".6"/></g>
+<g fill="none" stroke-width="3" stroke-linejoin="round"><path d="M727 249V104H983V249H727" stroke="#DFA454" stroke-opacity=".72"/><path d="M1116 260V150H1035V260H1116" stroke="#79E7A2" stroke-opacity=".65"/></g>
+<rect x="965" y="87" width="36" height="34" rx="5" fill="#4A3C22" stroke="#F4C270"/><rect class="dock1" x="969" y="91" width="28" height="26" rx="3" fill="#FFBE63" opacity=".5"/>
+<rect x="1018" y="133" width="34" height="34" rx="5" fill="#153F2A" stroke="#6EE4A4"/><rect class="dock2" x="1022" y="137" width="26" height="26" rx="3" fill="#7BE99D" opacity=".5"/>
+<g class="a" transform="translate(727 249)"><rect x="-13" y="-10" width="26" height="20" rx="4" fill="#FFCB76" stroke="#FFF0B9"/><path d="M-7 -4h14v8H-7z" fill="#674312"/><circle cx="-8" cy="7" r="2" fill="#211B10"/></g>
+<g class="b" transform="translate(1116 260)"><rect x="-12" y="-10" width="24" height="20" rx="4" fill="#8CF0A7" stroke="#D8FFE1"/><path d="M-7 -4h14v8H-7z" fill="#1D653E"/></g>
+<g font-family="monospace" font-size="10" fill="#AFC8A6"><circle cx="680" cy="294" r="4" fill="#FFC974"/><text x="690" y="298">AGV A</text><circle cx="764" cy="294" r="4" fill="#8CF0A7"/><text x="774" y="298">AGV B</text><text x="1148" y="298" text-anchor="end">SCHEMATIC ONLY</text></g>
+</svg>
