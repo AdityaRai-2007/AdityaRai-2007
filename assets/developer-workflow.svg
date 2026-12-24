@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img"><title>Developer console and ecosystem</title><desc>Developer workflow: explore, test, build and refine. Prioritizes usable interfaces and efficient software.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1525"/><stop offset="1" stop-color="#152B43"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#4C6886" stroke-opacity=".12" fill="none"/></pattern></defs>
+<style><![CDATA[.cursor{animation:blink 1.2s step-end infinite}.flow{stroke-dasharray:7 8;animation:flow 1.8s linear infinite}.node{animation:pulse 5s ease-in-out infinite}.node:nth-child(2){animation-delay:-1.5s}.node:nth-child(3){animation-delay:-3s}@keyframes blink{50%{opacity:0}}@keyframes flow{to{stroke-dashoffset:-30}}@keyframes pulse{50%{opacity:.68}}@media(prefers-reduced-motion:reduce){.cursor,.flow,.node{animation:none!important}}]]></style>
+<rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#bg)" stroke="#344D68" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#grid)"/>
+<rect x="25" y="25" width="580" height="310" rx="15" fill="#081221" stroke="#2E4964"/><path d="M25 65H605" stroke="#2E4964"/>
+<g fill="#91ABC8"><circle cx="47" cy="45" r="5" fill="#EC7F79"/><circle cx="66" cy="45" r="5" fill="#EACB72"/><circle cx="85" cy="45" r="5" fill="#5BE7C4"/></g>
+<text x="315" y="50" text-anchor="middle" font-family="monospace" font-size="14" fill="#9BB1CC">aditya@github: ~</text>
+<g font-family="monospace" font-size="19" fill="#DAE8F6">
+<text x="48" y="100"><tspan fill="#66E8C7">$</tspan> cat workflow.txt</text>
+<text x="48" y="137"><tspan fill="#8AB7E8">GOAL</tspan><tspan x="198">Useful software</tspan></text>
+<text x="48" y="169"><tspan fill="#8AB7E8">PRIORITY</tspan><tspan x="198">Responsive interfaces</tspan></text>
+<text x="48" y="201"><tspan fill="#8AB7E8">CONSTRAINT</tspan><tspan x="198">Modest hardware</tspan></text>
+<text x="48" y="233"><tspan fill="#8AB7E8">APPROACH</tspan><tspan x="198">Prototype and test</tspan></text>
+<text x="48" y="265"><tspan fill="#8AB7E8">MINDSET</tspan><tspan x="198">Keep improving</tspan></text>
+<text x="48" y="307" fill="#66E8C7">$</text><rect class="cursor" x="68" y="291" width="12" height="19" fill="#66E8C7"/>
+</g>
+<text x="635" y="62" font-size="16" letter-spacing="3" fill="#83D8D3" font-family="monospace">HOW I BUILD</text>
+<path d="M898 179H814Q786 179 786 116H724 M898 179H814Q786 179 786 257H724 M898 179H1041" fill="none" stroke="#3A647C" stroke-width="2"/>
+<path class="flow" d="M898 179H814Q786 179 786 116H724 M898 179H814Q786 179 786 257H724 M898 179H1041" fill="none" stroke="#57DFC7" stroke-width="2"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g class="node"><rect x="635" y="89" rx="12" width="120" height="54" fill="#1C3E54" stroke="#529DCA"/><text x="695" y="112" fill="#F0F6FF" font-weight="700" font-size="16">EXPLORE</text><text x="695" y="129" fill="#AFC9E2" font-size="12">Ideas</text></g>
+<g class="node"><rect x="635" y="230" rx="12" width="120" height="54" fill="#293750" stroke="#9E94E7"/><text x="695" y="253" fill="#F0F6FF" font-weight="700" font-size="16">TEST</text><text x="695" y="270" fill="#AFC9E2" font-size="12">Prototypes</text></g>
+<g class="node"><rect x="1020" y="151" rx="12" width="152" height="56" fill="#18413F" stroke="#5BE7C4"/><text x="1096" y="174" fill="#F0F6FF" font-weight="700" font-size="16">REFINE</text><text x="1096" y="191" fill="#AFC9E2" font-size="12">Feedback</text></g>
+<circle cx="920" cy="179" r="68" fill="#142F43" stroke="#68E6CC" stroke-width="2"/><circle cx="920" cy="179" r="57" stroke="#477E91" stroke-dasharray="3 5" fill="none"/>
+<text x="920" y="175" font-size="25" font-weight="bold" fill="#E7F9FF">BUILD</text><text x="920" y="197" font-size="14" fill="#86D6CC">IDEAS → CODE</text></g>
+</svg>
