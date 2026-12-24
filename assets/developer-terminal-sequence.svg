@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="365" viewBox="0 0 1200 365" role="img">
+<title>Developer workflow</title><desc>Terminal-inspired demonstration of the workflow: Explore ideas, build prototypes, test, and refine. Animated sequential output and illustrated progress, not real test results.</desc>
+<defs>
+<linearGradient id="base" x2="1" y2="1"><stop stop-color="#161A20"/><stop offset="1" stop-color="#251C1E"/></linearGradient>
+<clipPath id="typed"><rect class="type" x="49" y="81" width="420" height="30"/></clipPath>
+</defs>
+<style><![CDATA[
+.type{animation:type 12s steps(22,end) infinite}.line{animation:show 12s steps(1,end) infinite}.l1{animation-delay:0s}.l2{animation-delay:0s}.l3{animation-delay:0s}.l4{animation-delay:0s}.l5{animation-delay:0s}
+.l1{animation-name:line1}.l2{animation-name:line2}.l3{animation-name:line3}.l4{animation-name:line4}.l5{animation-name:line5}
+.bar{animation:bar 12s linear infinite;transform-origin:758px 298px;transform-box:view-box}.cursor{animation:blink 1s step-end infinite}
+@keyframes type{0%{width:0}17%,96%{width:420px}100%{width:0}}
+@keyframes line1{0%{opacity:0}22%,96%{opacity:1}100%{opacity:0}}
+@keyframes line2{0%{opacity:0}33%,96%{opacity:1}100%{opacity:0}}
+@keyframes line3{0%{opacity:0}45%,96%{opacity:1}100%{opacity:0}}
+@keyframes line4{0%{opacity:0}57%,96%{opacity:1}100%{opacity:0}}
+@keyframes line5{0%{opacity:0}72%,96%{opacity:1}100%{opacity:0}}
+@keyframes bar{0%,20%{transform:scaleX(0)}76%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.type,.line,.bar,.cursor{animation:none!important;opacity:1}}
+]]></style>
+<rect x="1" y="1" width="1198" height="363" rx="20" fill="url(#base)" stroke="#63494B" stroke-width="2"/>
+<rect x="25" y="25" width="635" height="315" rx="13" fill="#13171D" stroke="#47505A"/><path d="M25 67H660" stroke="#47505A"/>
+<circle cx="47" cy="46" r="5.8" fill="#FF7E79"/><circle cx="67" cy="46" r="5.8" fill="#FFD17C"/><circle cx="87" cy="46" r="5.8" fill="#87D8A2"/>
+<text x="343" y="51" text-anchor="middle" font-family="monospace" font-size="14" fill="#C6BFC0">aditya@github: ~/workflow</text>
+<g font-family="monospace" font-size="19" fill="#E8E4DF">
+<text x="48" y="102" clip-path="url(#typed)"><tspan fill="#FF9C8B">$</tspan> cat workflow.txt</text>
+<text class="line l1" x="48" y="145"><tspan fill="#E9B57B">01</tspan>  Explore the problem</text>
+<text class="line l2" x="48" y="182"><tspan fill="#E9B57B">02</tspan>  Build a usable prototype</text>
+<text class="line l3" x="48" y="219"><tspan fill="#E9B57B">03</tspan>  Test behavior and performance</text>
+<text class="line l4" x="48" y="256"><tspan fill="#E9B57B">04</tspan>  Refine based on feedback</text>
+<text class="line l5" x="48" y="301"><tspan fill="#87D8A2">→</tspan>  Keep iterating.</text>
+<rect class="cursor" x="265" y="284" width="11" height="21" fill="#FF9C8B"/>
+</g>
+<text x="704" y="60" font-family="monospace" letter-spacing="2.8" font-size="14" fill="#F1AA97">PROCESS / BUILD CYCLE</text>
+<path d="M733 104V246" stroke="#80605C" stroke-width="2" stroke-dasharray="3 5"/>
+<g font-family="Arial,sans-serif" font-size="20" font-weight="600" fill="#F0DDD5">
+<g class="line l1"><circle cx="733" cy="107" r="10" fill="#F1B478"/><text x="758" y="114">Explore</text></g>
+<g class="line l2"><circle cx="733" cy="152" r="10" fill="#FF8D82"/><text x="758" y="159">Prototype</text></g>
+<g class="line l3"><circle cx="733" cy="197" r="10" fill="#B59CEF"/><text x="758" y="204">Test</text></g>
+<g class="line l4"><circle cx="733" cy="242" r="10" fill="#84CDA3"/><text x="758" y="249">Refine</text></g></g>
+<rect x="758" y="285" width="370" height="12" rx="6" fill="#413738"/><rect class="bar" x="758" y="285" width="370" height="12" rx="6" fill="#F19F90"/>
+<text x="758" y="320" font-family="monospace" fill="#CBB5AB" font-size="12">ITERATION / CONCEPTUAL SEQUENCE</text>
+</svg>
