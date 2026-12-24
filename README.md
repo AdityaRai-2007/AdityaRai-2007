@@ -4,11 +4,9 @@
 
 ## About me
 
-I'm a developer who enjoys turning ideas into interactive software, solving problems, and exploring how good design and efficient engineering fit together.
+I'm a developer who enjoys turning ideas into interactive software, with a focus on web development, game development, and performance optimization.
 
-- Building interactive web experiences and experimenting with game development.
-- Interested in performance optimization and making demanding software run smoothly on modest hardware.
-- Always learning, experimenting, and improving how I approach problems.
+<img src="./assets/developer-console.svg" alt="Developer console: Aditya Narayan Rai, developer; web and game development, performance optimization and problem solving; connected ecosystem of building, exploring and optimizing." width="100%" />
 
 ## Technologies
 
@@ -20,11 +18,9 @@ I'm a developer who enjoys turning ideas into interactive software, solving prob
 
 ## Featured project
 
-### [ITCS — Industrial logistics simulator](https://github.com/AdityaRai-2007/ITCS)
+[![ITCS — Industrial logistics simulator, animated warehouse concept illustration](./assets/itcs-project-card.svg)](https://github.com/AdityaRai-2007/ITCS)
 
 An interactive web simulation of industrial logistics and automated guided vehicle fleet operations, with warehouse maps and route-planning concepts.
-
-**Focus:** interactive interfaces · logistics simulation · problem solving
 
 [View repository →](https://github.com/AdityaRai-2007/ITCS)
 
@@ -37,3 +33,5 @@ An interactive web simulation of industrial logistics and automated guided vehic
 ---
 
 <p align="center"><strong>Build. Learn. Iterate.</strong><br/><sub>Always curious about what software can do better.</sub></p>
+
+<sub>Layout inspiration: [Vikbg](https://github.com/Vikbg) · [moiz-codez](https://github.com/moiz-codez) · [Anurag Hazra](https://github.com/anuraghazra). Original artwork and layout.</sub>
