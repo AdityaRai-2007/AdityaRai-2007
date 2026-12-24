@@ -20,7 +20,7 @@ I'm a developer who enjoys turning ideas into interactive software, solving prob
 
 ## Featured project
 
-### [ITCS — Industrial Transport & Control System](https://github.com/AdityaRai-2007/ITCS)
+### [ITCS — Industrial logistics simulator](https://github.com/AdityaRai-2007/ITCS)
 
 An interactive web simulation of industrial logistics and automated guided vehicle fleet operations, with warehouse maps and route-planning concepts.
 
