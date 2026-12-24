@@ -1,14 +1,33 @@
-# Hi there, I'm Aditya Narayan Rai 👋
+<div align="center">
+  <img src="./assets/profile-banner.svg" alt="Aditya Narayan Rai — Developer | Web Development | Game Development | Problem Solving" width="100%" />
+</div>
 
-Developer passionate about problem-solving and creating engaging digital experiences. Currently exploring game development and web technologies.
+## About me
 
-### 🛠️ About Me
-- 🔭 I’m currently working on interactive projects using **Unity 6.5** and exploring web builds.
-- 🌱 I’m constantly learning new ways to optimize performance and applying structural problem identification to my code.
-- ⚡ Fun fact: I have a knack for getting heavy software and demanding games to run smoothly on low-spec hardware.
+I'm a developer who enjoys turning ideas into interactive software, solving problems, and exploring how good design and efficient engineering fit together.
 
-### 💻 Tech Stack & Tools
-*Here are a few technologies I work with:*
-- **Game Development:** Unity, C# 
-- **Web Technologies:** HTML, CSS, JavaScript
-- **Tools & Platforms:** Git, GitHub, Unity Hub
+- Building interactive web experiences and experimenting with game development.
+- Interested in performance optimization and making demanding software run smoothly on modest hardware.
+- Always learning, experimenting, and improving how I approach problems.
+
+## Technologies
+
+| Focus | Tools |
+| :--- | :--- |
+| **Web development** | `HTML` · `CSS` · `JavaScript` |
+| **Game development** | `Unity` · `C#` |
+| **Version control** | `Git` · `GitHub` |
+
+## Featured project
+
+### [ITCS — Industrial Transport & Control System](https://github.com/AdityaRai-2007/ITCS)
+
+An interactive web simulation of industrial logistics and automated guided vehicle fleet operations, with warehouse maps and route-planning concepts.
+
+**Focus:** interactive interfaces · logistics simulation · problem solving
+
+[View repository →](https://github.com/AdityaRai-2007/ITCS)
+
+---
+
+<p align="center"><strong>Build. Learn. Iterate.</strong><br/><sub>Always curious about what software can do better.</sub></p>
