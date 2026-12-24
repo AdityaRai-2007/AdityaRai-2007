@@ -6,11 +6,32 @@
  <radialGradient id="glow"><stop stop-color="#33BBD6" stop-opacity=".18"/><stop offset="1" stop-color="#33BBD6" stop-opacity="0"/></radialGradient>
  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A4B5D4" stroke-opacity=".06"/></pattern>
 </defs>
+<style><![CDATA[
+  .orbit-slow { transform-box: fill-box; transform-origin: center; animation: orbit 18s linear infinite; }
+  .orbit-reverse { transform-box: fill-box; transform-origin: center; animation: orbitReverse 24s linear infinite; }
+  .halo { animation: haloPulse 5s ease-in-out infinite; }
+  .particle { animation: floatGlow 6s ease-in-out infinite; }
+  .particle:nth-child(2) { animation-delay: -2s; }
+  .particle:nth-child(3) { animation-delay: -4s; }
+  .signal { stroke-dasharray: 20 105; animation: signal 4s linear infinite; }
+  @keyframes orbit { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes orbitReverse { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
+  @keyframes haloPulse { 0%,100% { opacity:.65; } 50% {opacity:1; } }
+  @keyframes floatGlow {0%,100% {transform:translateY(0);opacity:.25} 50%{transform:translateY(-9px);opacity:.85}}
+  @keyframes signal {from{stroke-dashoffset:125} to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion: reduce) { .orbit-slow,.orbit-reverse,.halo,.particle,.signal {animation:none!important;} }
+]]></style>
 <rect x="1" y="1" width="1198" height="348" rx="24" fill="url(#bg)" stroke="#334865" stroke-width="2"/>
 <rect x="2" y="2" width="1196" height="346" rx="23" fill="url(#grid)"/>
-<ellipse cx="1010" cy="160" rx="205" ry="167" fill="url(#glow)"/>
+<ellipse class="halo" cx="1010" cy="160" rx="205" ry="167" fill="url(#glow)"/>
 <path d="M56 55H111L124 68H197" fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
 <circle cx="56" cy="55" r="3.5" fill="#5BE7C4"/>
+<path class="signal" d="M56 55H111L124 68H197" fill="none" stroke="#D0FFF4" stroke-width="3" stroke-linecap="round"/>
+<g fill="#70E3D1">
+ <circle class="particle" cx="734" cy="100" r="2.5"/>
+ <circle class="particle" cx="811" cy="72" r="2"/>
+ <circle class="particle" cx="748" cy="267" r="3"/>
+</g>
 <text x="56" y="107" fill="#85E7D8" font-family="monospace" font-size="15" letter-spacing="3.2">HELLO WORLD / DEVELOPER</text>
 <text x="56" y="175" fill="#F2F7FF" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">Aditya Narayan Rai</text>
 <text x="58" y="215" fill="#AFC1DA" font-family="Arial, Helvetica, sans-serif" font-size="21">Turning ideas into interactive software.</text>
@@ -22,11 +43,15 @@
 <g transform="translate(978 172)">
  <circle r="112" fill="none" stroke="#3A607D" stroke-width="1"/>
  <circle r="84" fill="none" stroke="#487A90" stroke-dasharray="4 8"/>
- <ellipse rx="141" ry="56" transform="rotate(-32)" fill="none" stroke="#51E2CC" stroke-opacity=".76" stroke-width="1.8"/>
- <ellipse rx="141" ry="56" transform="rotate(32)" fill="none" stroke="#6EA8F2" stroke-opacity=".55" stroke-width="1.8"/>
+ <g class="orbit-slow">
+ <g transform="rotate(-32)"><ellipse rx="141" ry="56" fill="none" stroke="#51E2CC" stroke-opacity=".76" stroke-width="1.8"/><circle cx="141" cy="0" r="5.5" fill="#5BE7C4"/><circle cx="-141" cy="0" r="2.5" fill="#367C86"/></g>
+ </g>
+ <g class="orbit-reverse">
+ <g transform="rotate(32)"><ellipse rx="141" ry="56" fill="none" stroke="#6EA8F2" stroke-opacity=".55" stroke-width="1.8"/><circle cx="-141" cy="0" r="4.5" fill="#61A9F8"/><circle cx="141" cy="0" r="2.5" fill="#3E608E"/></g>
+ </g>
  <circle r="64" fill="#10283B" stroke="#4FBBCE" stroke-width="1.5"/>
  <text text-anchor="middle" y="12" font-family="monospace" font-size="32" font-weight="bold" fill="url(#accent)">&lt;/&gt;</text>
- <circle cx="113" cy="-69" r="6" fill="#5BE7C4"/><circle cx="-113" cy="-69" r="4" fill="#61A9F8"/>
+ 
  <circle cx="0" cy="112" r="3" fill="#738CA5"/>
 </g>
 <path d="M1075 295h66v-19" fill="none" stroke="#57738F" stroke-width="1.2"/>
