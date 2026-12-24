@@ -12,11 +12,11 @@ I'm a developer who enjoys turning ideas into interactive software, solving prob
 
 ## Technologies
 
-| Focus | Tools |
-| :--- | :--- |
-| **Web development** | `HTML` · `CSS` · `JavaScript` |
-| **Game development** | `Unity` · `C#` |
-| **Version control** | `Git` · `GitHub` |
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="HTML, CSS, JavaScript, Unity, C sharp, Git, and GitHub" width="100%" />
+</div>
+
+**Web:** HTML, CSS, JavaScript · **Game development:** Unity, C# · **Version control:** Git, GitHub
 
 ## Featured project
 
@@ -27,6 +27,12 @@ An interactive web simulation of industrial logistics and automated guided vehic
 **Focus:** interactive interfaces · logistics simulation · problem solving
 
 [View repository →](https://github.com/AdityaRai-2007/ITCS)
+
+## GitHub activity
+
+<img src="./assets/activity-snapshot.svg" alt="Animated snapshot of public GitHub contribution activity on December 24, 2026" width="100%" />
+
+<sub>Snapshot from the public GitHub calendar. For current activity, [view the live contribution graph](https://github.com/AdityaRai-2007#js-contribution-activity-description).</sub>
 
 ---
 
