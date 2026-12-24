@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Aditya Narayan Rai — Developer | Web Development | Game Development | Problem Solving" width="100%" />
+  <img src="./assets/profile-banner-animated.svg" alt="Aditya Narayan Rai — Developer | Web Development | Game Development | Problem Solving" width="100%" />
 </div>
 
 ## About me
